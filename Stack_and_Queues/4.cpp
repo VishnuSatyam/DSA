@@ -132,6 +132,11 @@ public:
     }
 };
 
+/*Complexity
+- Time: \(O(N)\)
+- Auxiliary space: \(O(N)\)*/
+
+
 /*
 Let's forget the contribution formula for a moment. We'll understand just these two loops.
 
